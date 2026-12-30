@@ -4,7 +4,7 @@
 
 Mostres gratuïtes · Muestras gratuitas · Free samples
 
-Introducció i capítol 1 · Introducción y capítulo 1 · Introduction and chapter 1:
+Índex, Introducció i Capítol 1 · Índice, Introducción y Capítulo 1 · Contents, Introduction and Chapter 1:
 
 - Català: [Tractament del senyal](Tractament_del_senyal/Mostra_gratuita.pdf)
 - Castellano: [Tratamiento de la señal](Tratamiento_de_la_senal/Muestra_gratuita.pdf)
