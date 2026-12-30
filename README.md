@@ -18,7 +18,7 @@ Capítol 1 · Capítulo 1 · Chapter 1:
 
 **Francesc Solsona** (Escola Politècnica Superior, Universitat de Lleida)
 
-Resum, índex i capítol 1 · Resumen, índice y capítulo 1 · Abstract, contents and chapter 1:
+Capítol 1 · Capítulo 1 · Chapter 1:
 
 - Català: [Sistemes Operatius. Teoria, problemes i pràctica](Sistemes_Operatius/Mostra_gratuita.pdf)
 - Castellano: [Sistemas Operativos. Teoría, problemas y práctica](Sistemas_Operativos/Muestra_gratuita.pdf)
