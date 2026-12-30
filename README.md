@@ -1,8 +1,8 @@
 # Llibres · Libros · Books
 
-**Francesc Clarià** (Escola Politècnica Superior, Universitat de Lleida)
-
 Mostres gratuïtes · Muestras gratuitas · Free samples
+
+**Francesc Clarià** (Escola Politècnica Superior, Universitat de Lleida)
 
 Capítol 1 · Capítulo 1 · Chapter 1:
 
