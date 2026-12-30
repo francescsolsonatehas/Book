@@ -16,4 +16,14 @@ Capítol 1 · Capítulo 1 · Chapter 1:
 - Castellano: [Identificación de sistemas. Control adaptativo](Identificacion_de_sistemas/Muestra_gratuita.pdf)
 - English: [System identification. Adaptive control](System_identification/Free_sample.pdf)
 
-© Francesc Clarià. Tots els drets reservats · Todos los derechos reservados · All rights reserved
+**Francesc Solsona** (Escola Politècnica Superior, Universitat de Lleida)
+
+Resum, índex i capítol 1 · Resumen, índice y capítulo 1 · Abstract, contents and chapter 1:
+
+- Català: [Sistemes Operatius. Teoria, problemes i pràctica](Sistemes_Operatius/Mostra_gratuita.pdf)
+- Castellano: [Sistemas Operativos. Teoría, problemas y práctica](Sistemas_Operativos/Muestra_gratuita.pdf)
+- English: [Operating Systems. Theory, problems and practice](Operating_Systems/Free_sample.pdf)
+
+Contacte · Contacto · Contact: fsolsonatehas@gmail.com
+
+© Francesc Clarià · © Francesc Solsona. Tots els drets reservats · Todos los derechos reservados · All rights reserved
