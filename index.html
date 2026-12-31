@@ -5,90 +5,81 @@
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Llibres · Libros · Books</title>
 <meta name="description" content="Mostres gratuïtes de llibres universitaris en català, castellà i anglès. Free samples of university textbooks in Catalan, Spanish and English.">
-<style>
-  :root{--navy:#1F3A5F;--soft:#EEF3F9;--line:#C9D6E6;--ink:#1d2733;--accent:#2E7D5B}
-  *{box-sizing:border-box}
-  body{margin:0;font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",Helvetica,Arial,sans-serif;color:var(--ink);line-height:1.5}
-  main{max-width:760px;margin:0 auto;padding:36px 20px 60px}
-  h1{color:var(--navy);font-size:1.9rem;line-height:1.2;margin:0 0 6px}
-  .lead{color:#44546a;margin:0 0 28px;font-size:1.05rem}
-  .grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:14px}
-  section{border:1px solid var(--line);border-radius:12px;padding:16px 18px;background:#fff}
-  section h2{font-size:1.05rem;margin:0 0 4px;color:var(--navy)}
-  section p{margin:0 0 12px;font-size:.92rem;color:#44546a}
-  h2.book{color:var(--navy);font-size:1.15rem;line-height:1.3;margin:30px 0 12px}
-  a.btn{display:block;text-decoration:none;text-align:center;font-weight:600;border-radius:8px;padding:10px 12px;margin-top:8px}
-  a.main{background:var(--navy);color:#fff}
-  a.sec{border:2px solid var(--navy);color:var(--navy)}
-  section{display:flex;flex-direction:column}
-  section p{flex:1}
-  .note{margin-top:30px;background:var(--soft);border-radius:10px;padding:14px 16px;font-size:.88rem;color:#44546a}
-  footer{margin-top:26px;font-size:.82rem;color:#5b6b80}
-</style>
+<link rel="stylesheet" href="estil.css">
 </head>
 <body>
 <main>
-  <h1>Llibres<br><span style="font-weight:500">Libros · Books</span></h1>
-  <p class="lead">Mostres gratuïtes del primer capítol · Muestras gratuitas del primer capítulo · Free samples of the first chapter</p>
-
-  <h2 class="book">Francesc Clarià · Escola Politècnica Superior, Universitat de Lleida</h2>
-  <div class="grid">
-    <section lang="ca">
-      <h2>Tractament del senyal</h2>
-      <p>Tècniques en temps i en freqüència. Tractament i modulació analògica de senyals. La introducció i el primer capítol, amb exemples i problemes resolts.</p>
-      <a class="btn main" href="Tractament_del_senyal/Mostra_gratuita.pdf">Mostra gratuïta del llibre (PDF)</a>
-    </section>
-    <section lang="es">
-      <h2>Tratamiento de la señal</h2>
-      <p>Técnicas en tiempo y en frecuencia. Tratamiento y modulación analógica de señales. La introducción y el primer capítulo, con ejemplos y problemas resueltos.</p>
-      <a class="btn main" href="Tratamiento_de_la_senal/Muestra_gratuita.pdf">Muestra gratuita del libro (PDF)</a>
-    </section>
-    <section lang="en">
-      <h2>Signal Processing</h2>
-      <p>Time- and frequency-domain techniques. Analogue signal processing and modulation. The introduction and the first chapter, with examples and solved problems.</p>
-      <a class="btn main" href="Signal_Processing/Free_sample.pdf">Free book sample (PDF)</a>
-    </section>
-  </div>
-
-  <div class="grid" style="margin-top:22px">
-    <section lang="ca">
-      <h2>Identificació de sistemes. Control adaptatiu</h2>
-      <p>Processos aleatoris, soroll, mesura de la informació i capacitat de canal. El primer capítol sencer, amb cinc problemes resolts.</p>
-      <a class="btn main" href="Identificacio_de_sistemes/Mostra_gratuita.pdf">Mostra gratuïta del llibre (PDF)</a>
-    </section>
-    <section lang="es">
-      <h2>Identificación de sistemas. Control adaptativo</h2>
-      <p>Procesos aleatorios, ruido, medición de la información y capacidad de canal. El primer capítulo completo, con cinco problemas resueltos.</p>
-      <a class="btn main" href="Identificacion_de_sistemas/Muestra_gratuita.pdf">Muestra gratuita del libro (PDF)</a>
-    </section>
-    <section lang="en">
-      <h2>System identification. Adaptive control</h2>
-      <p>Random processes, noise, measurement of information and channel capacity. The complete first chapter, with five solved problems.</p>
-      <a class="btn main" href="System_identification/Free_sample.pdf">Free book sample (PDF)</a>
-    </section>
-  </div>
+  <h1>Llibres<br><span style="font-weight:500;color:#44546a;font-size:1.35rem">Libros · Books</span></h1>
+  <p class="lead hub">Mostres gratuïtes · Muestras gratuitas · Free samples</p>
 
   <h2 class="book">Francesc Solsona · Escola Politècnica Superior, Universitat de Lleida</h2>
   <div class="grid">
-    <section lang="ca">
-      <h2>Sistemes Operatius. Teoria, problemes i pràctica</h2>
-      <p>Processos, memòria, sistema de fitxers, seguretat i sistemes distribuïts, amb casos d'estudi sobre Linux. El resum, l'índex sencer i el primer capítol, amb vint-i-cinc problemes resolts.</p>
-      <a class="btn main" href="Sistemes_Operatius/Mostra_gratuita.pdf">Mostra gratuïta del llibre (PDF)</a>
+    <section class="card" lang="ca">
+      <img src="Sistemes_Operatius/portada.jpg" alt="Sistemes Operatius">
+      <h2>Sistemes Operatius</h2>
+      <p>Teoria, problemes i pràctica</p>
+      <a class="btn" href="Sistemes_Operatius/">Veure el llibre</a>
     </section>
-    <section lang="es">
-      <h2>Sistemas Operativos. Teoría, problemas y práctica</h2>
-      <p>Procesos, memoria, sistema de archivos, seguridad y sistemas distribuidos, con casos de estudio sobre Linux. El resumen, el índice entero y el primer capítulo, con veinticinco problemas resueltos.</p>
-      <a class="btn main" href="Sistemas_Operativos/Muestra_gratuita.pdf">Muestra gratuita del libro (PDF)</a>
+    <section class="card" lang="es">
+      <img src="Sistemas_Operativos/portada.jpg" alt="Sistemas Operativos">
+      <h2>Sistemas Operativos</h2>
+      <p>Teoría, problemas y práctica</p>
+      <a class="btn" href="Sistemas_Operativos/">Ver el libro</a>
     </section>
-    <section lang="en">
-      <h2>Operating Systems. Theory, problems and practice</h2>
-      <p>Processes, memory, file system, security and distributed systems, with Linux case studies. The abstract, the full table of contents and the first chapter, with twenty-five solved problems.</p>
-      <a class="btn main" href="Operating_Systems/Free_sample.pdf">Free book sample (PDF)</a>
+    <section class="card" lang="en">
+      <img src="Operating_Systems/portada.jpg" alt="Operating Systems">
+      <h2>Operating Systems</h2>
+      <p>Theory, problems and practice</p>
+      <a class="btn" href="Operating_Systems/">See the book</a>
     </section>
   </div>
 
-  <footer>© Francesc Clarià · © Francesc Solsona. Tots els drets reservats · Todos los derechos reservados · All rights reserved<br>
-  Contacte · Contacto · Contact: <a href="mailto:fsolsonatehas@gmail.com">fsolsonatehas@gmail.com</a></footer>
+  <h2 class="book">Francesc Clarià · Escola Politècnica Superior, Universitat de Lleida</h2>
+  <div class="grid">
+    <section class="card" lang="ca">
+      <img src="Tractament_del_senyal/portada.jpg" alt="Tractament del senyal">
+      <h2>Tractament del senyal</h2>
+      <p>Tècniques en temps i en freqüència. Tractament i modulació analògica de senyals</p>
+      <a class="btn" href="Tractament_del_senyal/">Veure el llibre</a>
+    </section>
+    <section class="card" lang="es">
+      <img src="Tratamiento_de_la_senal/portada.jpg" alt="Tratamiento de la señal">
+      <h2>Tratamiento de la señal</h2>
+      <p>Técnicas en tiempo y en frecuencia. Tratamiento y modulación analógica de señales</p>
+      <a class="btn" href="Tratamiento_de_la_senal/">Ver el libro</a>
+    </section>
+    <section class="card" lang="en">
+      <img src="Signal_Processing/portada.jpg" alt="Signal Processing">
+      <h2>Signal Processing</h2>
+      <p>Time- and frequency-domain techniques. Analogue signal processing and modulation</p>
+      <a class="btn" href="Signal_Processing/">See the book</a>
+    </section>
+  </div>
+  <div class="grid">
+    <section class="card" lang="ca">
+      <img src="Identificacio_de_sistemes/portada.jpg" alt="Identificació de sistemes">
+      <h2>Identificació de sistemes</h2>
+      <p>Control adaptatiu</p>
+      <a class="btn" href="Identificacio_de_sistemes/">Veure el llibre</a>
+    </section>
+    <section class="card" lang="es">
+      <img src="Identificacion_de_sistemas/portada.jpg" alt="Identificación de sistemas">
+      <h2>Identificación de sistemas</h2>
+      <p>Control adaptativo</p>
+      <a class="btn" href="Identificacion_de_sistemas/">Ver el libro</a>
+    </section>
+    <section class="card" lang="en">
+      <img src="System_identification/portada.jpg" alt="System identification">
+      <h2>System identification</h2>
+      <p>Adaptive control</p>
+      <a class="btn" href="System_identification/">See the book</a>
+    </section>
+  </div>
+
+  <footer>
+    Contacte · Contacto · Contact: <a href="mailto:fsolsonatehas@gmail.com">fsolsonatehas@gmail.com</a><br>
+    © Francesc Clarià · © Francesc Solsona. Tots els drets reservats · Todos los derechos reservados · All rights reserved
+  </footer>
 </main>
 </body>
 </html>
