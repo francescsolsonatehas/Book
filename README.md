@@ -12,6 +12,7 @@ Capítol 1 · Capítulo 1 · Chapter 1:
 
 Capítol 1 · Capítulo 1 · Chapter 1:
 
+- Català: [Identificació de sistemes. Control adaptatiu](Identificacio_de_sistemes/Mostra_gratuita.pdf)
 - Castellano: [Identificación de sistemas. Control adaptativo](Identificacion_de_sistemas/Muestra_gratuita.pdf)
 - English: [System identification. Adaptive control](System_identification/Free_sample.pdf)
 
