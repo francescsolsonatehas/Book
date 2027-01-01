@@ -6,6 +6,7 @@ Mostres gratuïtes · Muestras gratuitas · Free samples
 
 Capítol 1 · Capítulo 1 · Chapter 1:
 
+- Català: [Tractament del senyal](Tractament_del_senyal/Mostra_gratuita.pdf)
 - Castellano: [Tratamiento de la señal](Tratamiento_de_la_senal/Muestra_gratuita.pdf)
 - English: [Signal Processing](Signal_Processing/Free_sample.pdf)
 
